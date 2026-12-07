@@ -80,8 +80,8 @@
 ### 📊 GitHub Analytics & Streak
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Samirjon018&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2&text_color=C9D1D9" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Samirjon018&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9" height="165" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/Samirjon018/Samirjon018/main/generated/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/Samirjon018/Samirjon018/main/generated/top-langs.svg" height="165" alt="Top Languages" />
 </div>
 
 <br/>
