@@ -2,9 +2,8 @@ name: GitHub Stats Generator
 
 on:
   schedule:
-    # Har kuni Toshkent vaqti bilan soat 05:00 da (00:00 UTC) yangilanadi
     - cron: "0 0 * * *"
-  workflow_dispatch: # Qo'lda istalgan vaqtda ishga tushirish imkoniyati
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -17,19 +16,24 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.ACCESS_TOKEN }}
 
-      - name: Generate GitHub Stats
-        uses: jstrieb/github-stats@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-          GITHUB_ACTOR: Samirjon018
-          EXCLUDE_FORKS: "true"
-          # Ranglar sizning #0D1117 va #36BCF7 dizayningizga moslangan:
-          TEXT_COLOR: "#C9D1D9"
-          TITLE_COLOR: "#36BCF7"
-          ICON_COLOR: "#8A2BE2"
-          BG_COLOR: "#0D1117"
-          BORDER_COLOR: "#161B22"
+      - name: Generate Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=Samirjon018&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2&text_color=C9D1D9
+          path: generated/stats.svg
+          token: ${{ secrets.ACCESS_TOKEN }}
+
+      - name: Generate Top Languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=Samirjon018&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9
+          path: generated/top-langs.svg
+          token: ${{ secrets.ACCESS_TOKEN }}
 
       - name: Commit and push generated SVGs
         run: |
