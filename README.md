@@ -33,22 +33,28 @@
 - 📁 **[First Portfolio](https://samirjon-protofoilo.vercel.app/)** — Shaxsiy portfolio loyiham.
 
 ---
-### 🌐 Featured Repositories
 
-<p align="center">
+### 📌 Featured Repositories
+
+<div align="center">
   <a href="https://github.com/Samirjon018/AvtoServise">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samirjon018&repo=AvtoServise&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="AvtoServise" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=AvtoServise&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="AvtoServise" />
   </a>
   <a href="https://github.com/Samirjon018/tandir-restaurant">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samirjon018&repo=tandir-restaurant&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="Tandir Restaurant" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=tandir-restaurant&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="Tandir Restaurant" />
   </a>
   <a href="https://github.com/Samirjon018/First-Protofoilo">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samirjon018&repo=First-Protofoilo&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="First Portfolio" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=First-Protofoilo&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="First Portfolio" />
   </a>
-</p>
+  <a href="https://github.com/Samirjon018/Daftar">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=Daftar&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="Daftar CRM" />
+  </a>
+</div>
 
+---
 
 ### 🛠️ Tech Stack & Tools
+
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2000&pause=500&color=36BCF7&width=500&height=35&lines=Languages%3A+JS%2C+TS%2C+Python%2C+C%2B%2B%2C+Java%2C+SQL;Frontend%3A+HTML5%2C+CSS3%2C+Tailwind%2C+React%2C+Next.js;Backend+%26+DB%3A+Node.js%2C+FastAPI%2C+PostgreSQL%2C+Supabase%2C+Prisma;Tools%3A+Git%2C+GitHub%2C+VS+Code%2C+Vercel" alt="Tech Stack Typing" />
 </p>
@@ -56,10 +62,11 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nextjs,vue,nodejs,nestjs,nuxtjs,threejs,python,cpp,java,fastapi,vite,sqlite,supabase,mongodb,prisma,redis,docker,linux,bash,figma,postman,git,github,vscode&perline=10" alt="Tech Stack Icons" />
 </p>
+
 ---
 
-
 ### 🐍 Contribution Snake
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samirjon018/Samirjon018/output/github-contribution-grid-snake-dark.svg" />
@@ -67,20 +74,21 @@
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Samirjon018/Samirjon018/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
----
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Samirjon018&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2&text_color=C9D1D9" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samirjon018&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9" height="165" alt="Top Languages" />
-</p>
 
 ---
 
-### 📈 Contribution Streak
-<p align="center">
+### 📊 GitHub Analytics & Streak
+
+<div align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Samirjon018&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2&text_color=C9D1D9" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Samirjon018&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9" height="165" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://streak-stats.demolab.com?user=Samirjon018&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=8A2BE2&currStreakLabel=36BCF7" height="165" alt="GitHub Streak" />
-</p>
+</div>
 
 ---
 
@@ -94,6 +102,7 @@
 > *"Good software isn't just about code that works—it's about experiences people enjoy using."*
 
 ### ⚡ Connect With Me
+
 <p align="left">
   <a href="https://github.com/Samirjon018" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
