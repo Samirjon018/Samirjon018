@@ -31,6 +31,8 @@
 - 🍕 **[Oqtepa Lavash](https://oqtepa-lavash-seven.vercel.app/)** — Oqtepa Lavash veb-saytining frontend nusxasi.
 - 📈 **[Apex Trading](https://apex-five-psi.vercel.app/)** — Interaktiv interfeysli va GSAP animatsiyalariga ega trading platformasi.
 - 📁 **[First Portfolio](https://samirjon-protofoilo.vercel.app/)** — Shaxsiy portfolio loyiham.
+- ❄️ **[frost27](https://github.com/Samirjon018)** — Next.js 16.5.1, TypeScript, Tailwind CSS va GSAP asosida yaratilgan 2027-yil taymeri, bayram chiroqlari, qor yog‘ishi, tabriknoma, ko‘p tillilik (`uz`, `en`, `ru`) hamda `HolidayMusicBar` musiqa paneliga ega interaktiv bayram veb-ilovasi.
+- 🖥️ **[Cyber Portfolio v2 (`SAMIRJON // OS v2.0`)](https://github.com/Samirjon018)** — GSAP `Draggable` va `ScrollTrigger` neon effektlari, loyihalar live preview oynasi, `@Samirjon018` jonli GitHub telemetriyasi, `UZ / EN` til almashtirgich hamda maxsus ikonka va Open Graph banneriga ega interaktiv kiber-portfolio.
 
 ---
 
