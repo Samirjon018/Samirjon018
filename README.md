@@ -41,14 +41,14 @@
 ### 📌 Featured Repositories
 
   <a href="https://github.com/Samirjon018/ZeinthCode">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=ZeinthCode&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="Zeinth Code" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=ZeinthCode&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="Zeinth Code" />
   </a>
   <a href="https://github.com/Samirjon018/New-Year">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=New-Year&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="New Year" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=New-Year&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="New Year" />
   </a>
 <div align="center">
   <a href="https://github.com/Samirjon018/AvtoServise">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=AvtoServise&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="AvtoServise" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=AvtoServise&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="AvtoServise" />
   </a>
   <a href="https://github.com/Samirjon018/tandir-restaurant">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Samirjon018&repo=tandir-restaurant&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=8A2BE2" alt="Tandir Restaurant" />
