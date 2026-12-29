@@ -25,7 +25,7 @@
 
 ### 🌐 Live Projects & Portfolio
 - 🎓 **[Zeinth Code](https://zeinth-code.vercel.app)** — Dasturlash tillarini o'rgatuvchi platforma (Next.js, TypeScript, Supabase): kod muharriri, brauzerda Python, quizlar, Google orqali kirish, streak/XP va sertifikat.
-- 🎄 **[New Year](https://samirjon018.github.New-Year)** — HTML, CSS va JavaScript'da yozilgan interaktiv tabriknoma: yangi yil sanog'i, qor, sovg'a qutisi va havola orqali ismli tabrik.
+- 🎄 **[New Year](https://new-year-nu-umber.vercel.app/)** — HTML, CSS va JavaScript'da yozilgan interaktiv tabriknoma: yangi yil sanog'i, qor, sovg'a qutisi va havola orqali ismli tabrik.
 - 🚗 **[AvtoServise](https://github.com/Samirjon018/AvtoServise)** — Next.js va SQL asosida qurilgan onlayn bron qilish, elektron navbat va mijozlarni boshqarishga mo'ljallangan zamonaviy avtoservis platformasi.
 - 🍢 **[Tandir Restaurant](https://tandir-restaurant.vercel.app/)** — Next.js va Supabase asosida qurilgan zamonaviy restoran veb-ilovasi va onlayn buyurtma platformasi.
 - 📒 **[Daftar](https://daftar-teal.vercel.app/)** — Telegram va Instagram orqali sotadigan kichik sotuvchilar uchun CRM paneli (React): buyurtmalar, mijozlar, statistika, dark mode va CSV eksport.
